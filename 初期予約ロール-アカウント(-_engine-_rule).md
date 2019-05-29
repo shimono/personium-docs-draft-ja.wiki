@@ -32,4 +32,4 @@ ACL(ACLメソッド,Barファイル)で以下のように記述可能とする�
 ** ロール box/_engine  Subject　{CellURL}#_engine
 
 ### Rule発火
-
+* Rule 発火時のEngine呼び出し時に発行するトークンの仕様を変える
