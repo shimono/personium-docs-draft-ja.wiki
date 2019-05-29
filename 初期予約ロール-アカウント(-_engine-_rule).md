@@ -28,6 +28,8 @@ ACL(ACLメソッド,Barファイル)で以下のように記述可能とする�
 * これら予約語を登録可能とする。
 
 ### Engine
-* asEngine() でそのようなロールのトークンをつくるようにする。
+* asEngine() で以下スペックのトークンをつくるようにする。
+** ロール box/_engine  Subject　{CellURL}#_engine
 
+### Rule発火
 
