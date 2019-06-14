@@ -14,6 +14,7 @@ Cell単位の設定が優先され、Cell単位設定がない場合ユニット
 
 ||Unit 設定|Cell設定|備考|
 |:--|:--|:--|:--|
-|Cell URLへの GET||||
-|認可エンドポイント||||
-|パスワード変更||||
+|[Cell URLへのGET](https://personium.io/docs/ja/apiref/current/200_Cell_Root.html)|cell.relayhtmlurl.default|p:relayhtmlurl||
+|[認可エンドポイント](https://personium.io/docs/ja/apiref/current/292_OAuth2_Authorization_Endpoint.html)|cell.authorizationhtmlurl.default|p:authorizationhtmlurl||
+|[パスワード変更](https://personium.io/docs/ja/apiref/current/292_OAuth2_Authorization_Endpoint.html)|cell.authorizationpasswordchangehtmlurl.default|p:authorizationpasswordchangehtmlurl||
+
