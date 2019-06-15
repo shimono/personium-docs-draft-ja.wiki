@@ -59,13 +59,16 @@ Engineのライブラリ上で、以下のような記述が可能となるよ�
 
 Rule エンジンでのEngine呼び出しの際に、__ruleというロールのついたトークンを生成する。
 
-### 対応４ (Optional)
+### 別案 ACLのPrincipalとしての記述拡張
 
+現在ACLのPrincipalとしてはRole Instance URLとALLなどのPseudo-principalしか記述可能。
 Role以外にCell URLもACL上のPrincipalとしてかけるようにしたらよいのでは？
 
-- ExtCellのURL
-- 自身のCell
-- 自身のBox
+- ExtCellのURL:  ロールを紐づけなくても、そのCellをSubjectとするユーザならアクセスを許可
+- personium-localcell:  自分のCellをSubjectとして持つなら無条件にアクセスを許可
+- 自身のBoxのURL:  
+- 自身のBoxのAPPCell URL
+
 
 
 
