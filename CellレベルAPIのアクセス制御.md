@@ -16,3 +16,4 @@ BoxレベルAPI はrequireSchemaAuthz属性の設定でアプリ認証済みト�
   * HomeApp/Cell Managerなど特権アプリに発行されたトークンによるアクセス。(詳細は後述)  
 * BoxにCellレベルAPI許可情報を保存する枠組みの整備
 * HomeApp/CellManagerなど特権アプリを実現する枠組みの整備
+
