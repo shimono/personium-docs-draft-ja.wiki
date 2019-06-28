@@ -27,8 +27,8 @@ BoxレベルAPI はrequireSchemaAuthz属性の設定でアプリ認証済みト�
 * BoxにCellレベルAPI許可情報を保存する枠組みの整備
   * 特定の権限を付与されたBoxに対応するアプリは、CellレベルAPIに触れるようにする。
    （STEP1でROPCのみとした措置の緩和） 
-　* 方式１：BoxのSchemaURL のExtCellにロールを発行
-　* 方式２：BoxのSchemaURLを直接セルレベルACLのPrincipalに記述する。
+  * 方式１：BoxのSchemaURL のExtCellにロールを発行
+  * 方式２：BoxのSchemaURLを直接セルレベルACLのPrincipalに記述する。
 
 * ROPCでのトークン発行限定を強化する。
   * 特定のクライアント鍵を求める？（方式要検討）
